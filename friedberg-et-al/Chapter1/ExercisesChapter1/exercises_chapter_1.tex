@@ -4,6 +4,7 @@
 \usepackage{amsthm}
 \usepackage{bm}
 \usepackage{cancel}
+\usepackage{graphicx}
 
 \newtheorem*{conjecture}{Conjecture}
 \newtheorem*{theorem}{Theorem}
@@ -1766,5 +1767,15 @@ In other direction, suppose \(A \in W\). Then, given \(a_{1}, a_{2}, a_{3} \in F
     = \Big(a_{1}M_{1} + a_{2}M_{2} + a_{3}M_{3}\Big) \in span(\{M_{1}, M_{2}, M_{3}\})
 \end{equation*}
 and thus the span of \(\{M_{1}, M_{2}, M_{3}\}\) is the set of all symmetric \(2 \times 2\) matrices.
+
+
+\section*{1.4.11}
+
+
+Suppose \(v \in span(\{x\})\). Then \( v = ax \) for \( a \in F \) and \( v \in \{ ax: a \in F \} \). In other direction, suppose
+\( v \in \{ ax: a \in F \}\). Then \(v = ax\) and \( v \in span(\{x\}) \). We can interpret this geometrically as a straight line in 
+space going always through the origin:
+
+\includegraphics[scale=0.15]{img/ax_span_interpretation_r3.png}
 
 \end{document}
